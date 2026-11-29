@@ -1,28 +1,82 @@
-.apps-mantenimiento {
+.apps {
   min-height: 70vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: 20px;
   text-align: center;
-  padding: 20px;
+  padding: 40px 20px;
 }
 
-.apps-mantenimiento h1 {
+.apps h1 {
   color: #e75480;
   font-size: 2.5rem;
+  margin: 0;
 }
 
-.apps-mantenimiento p {
+.apps-intro {
   max-width: 600px;
   color: #555;
   font-size: 1.1rem;
+  margin: 0;
 }
 
-.btn-volver {
+.app-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 640px;
+  width: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #f3d3de;
+  border-radius: 24px;
+  box-shadow: 0 6px 20px rgba(231, 84, 128, 0.12);
+  text-align: left;
+}
+
+.app-icon {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.app-info h2 {
+  margin: 0 0 8px;
+  color: #333;
+  font-size: 1.4rem;
+}
+
+.app-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+  background: #fde8ef;
+  color: #e75480;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.app-info p {
+  margin: 0 0 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.app-features {
+  margin: 0 0 20px;
+  padding-left: 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.btn-play {
+  display: inline-block;
   background: #e75480;
-  color: white;
+  color: #fff;
   padding: 14px 28px;
   border-radius: 30px;
   text-decoration: none;
@@ -30,6 +84,30 @@
   transition: 0.3s;
 }
 
-.btn-volver:hover {
+.btn-play:hover,
+.btn-play:focus-visible {
   transform: translateY(-3px);
-} 
+}
+
+.btn-play:focus-visible {
+  outline: 3px solid #f3a6bf;
+  outline-offset: 3px;
+}
+
+.apps-pronto {
+  color: #888;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 560px) {
+  .app-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .app-features {
+    text-align: left;
+    display: inline-block;
+  }
+}
