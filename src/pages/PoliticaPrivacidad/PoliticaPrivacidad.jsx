@@ -79,6 +79,15 @@ function PoliticaPrivacidad() {
               que salen de tu dispositivo son los que recopilan
                automáticamente los servicios de anuncios de Google AdMob.
           </li>
+          <li>
+            Mi Office: los documentos y archivos que abrís o editás se guardan 
+            únicamente en tu dispositivo. No los enviamos a ningún servidor,
+             no los vemos y no los compartimos con nadie. Si desinstalás la
+              app o borrás sus datos desde los ajustes de Android, los archivos 
+              que hayas guardado solo dentro de la app se eliminan. Los únicos 
+              datos que salen de tu dispositivo son los que recopilan automáticamente
+               los servicios de anuncios de Google AdMob.
+          </li>
         </ul>
       </div>
 
